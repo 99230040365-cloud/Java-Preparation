@@ -1,0 +1,10 @@
+class Prg5
+{
+public static void main(String args[])
+{
+float pi=3.144f;
+it r = 5;
+float area = pi*r*r;
+System.out.print(" Area : " + area);
+}
+}
